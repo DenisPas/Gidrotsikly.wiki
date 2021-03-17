@@ -1,2 +1,2 @@
 
-https://denispas.github.io/Gidrotsikly/
+Home page https://denispas.github.io/Gidrotsikly/
